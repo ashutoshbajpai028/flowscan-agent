@@ -10,7 +10,10 @@ requires-python = ">=3.9"
 dependencies = [
     "opencv-python-headless",
     "imagehash",
-    "Pillow"
+    "Pillow",
+    "google-genai",
+    "pandas",
+    "networkx"
 ]
 
 [project.scripts]

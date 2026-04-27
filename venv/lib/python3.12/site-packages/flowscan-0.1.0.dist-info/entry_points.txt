@@ -1,0 +1,2 @@
+[console_scripts]
+flowscan = flowscan.cli:main

@@ -1,0 +1,7 @@
+UI Label,Event Name,Service Slug,Success Comment,Failure Comment
+Schedule new report,schedule-report,active-schedules,Report scheduled successfully,Report scheduled failed
+Upload file,file-upload-initiated,attachment-service,File picker opened,File picker failed
+Upload image,file-upload-initiated,attachment-service,Image picker opened,Image picker failed
+Attach,file-attached,attachment-service,File attached successfully,File attachment failed
+Generate Report,report-generate-initiated,report-service,Report generation started,Report generation failed
+Download,report-downloaded,report-service,Report downloaded,Download failed

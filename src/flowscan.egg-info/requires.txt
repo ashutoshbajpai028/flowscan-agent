@@ -1,0 +1,6 @@
+opencv-python-headless
+imagehash
+Pillow
+google-genai
+pandas
+networkx
