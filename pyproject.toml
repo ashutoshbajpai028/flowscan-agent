@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowscan"
+version = "0.1.0"
+description = "AI agent for extracting user flows from product videos."
+requires-python = ">=3.9"
+dependencies = [
+    "opencv-python-headless",
+    "imagehash",
+    "Pillow"
+]
+
+[project.scripts]
+flowscan = "flowscan.cli:main"
