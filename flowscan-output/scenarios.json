@@ -1,178 +1,45 @@
 [
   {
-    "start": "Choose Your Account",
-    "end": "Choose Your Account (3 step button highlighted)",
+    "start": "Master Dashboard",
+    "end": "Edit Bank modal",
     "path": [
-      "Choose Your Account",
-      "Choose Your Account (3 step button highlighted)"
+      "Master Dashboard",
+      "Master Dashboard Banks",
+      "Edit Bank modal"
     ]
   },
   {
-    "start": "Choose Your Account",
-    "end": "Choose Your Account (3 step selected, right panel details updated)",
+    "start": "Master Dashboard",
+    "end": "Report Generation started",
     "path": [
-      "Choose Your Account",
-      "Choose Your Account (3 step selected, right panel details updated)"
+      "Master Dashboard",
+      "Master Dashboard Reports",
+      "Report Generation started"
     ]
   },
   {
-    "start": "Choose Your Account",
-    "end": "Choose Your Account (TRADELOCKER button highlighted)",
+    "start": "Master Dashboard",
+    "end": "Report downloaded",
     "path": [
-      "Choose Your Account",
-      "Choose Your Account (TRADELOCKER button highlighted)"
+      "Master Dashboard",
+      "Master Dashboard Reports",
+      "Report downloaded"
     ]
   },
   {
-    "start": "Choose Your Account",
-    "end": "Choose Your Account (TRADELOCKER selected, Account size options appear)",
+    "start": "Master Dashboard",
+    "end": "Master Dashboard Webhooks",
     "path": [
-      "Choose Your Account",
-      "Choose Your Account (TRADELOCKER selected, Account size options appear)"
+      "Master Dashboard",
+      "Master Dashboard Webhooks"
     ]
   },
   {
-    "start": "Choose Your Account",
-    "end": "Choose Your Account (Account size options visible)",
+    "start": "Master Dashboard",
+    "end": "Master Dashboard Support",
     "path": [
-      "Choose Your Account",
-      "Choose Your Account (Account size options visible)"
-    ]
-  },
-  {
-    "start": "Choose Your Account",
-    "end": "Choose Your Account (25K button highlighted)",
-    "path": [
-      "Choose Your Account",
-      "Choose Your Account (25K button highlighted)"
-    ]
-  },
-  {
-    "start": "Choose Your Account",
-    "end": "Choose Your Account (25K selected, 'Get Funded' button price updated)",
-    "path": [
-      "Choose Your Account",
-      "Choose Your Account (25K selected, 'Get Funded' button price updated)"
-    ]
-  },
-  {
-    "start": "Choose Your Account",
-    "end": "Get Funded (Product Details screen)",
-    "path": [
-      "Choose Your Account",
-      "Get Funded (Product Details screen)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Product Details screen loaded)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Product Details screen loaded)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Add-ons and Bundles sections visible)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Add-ons and Bundles sections visible)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (2 Accounts bundle highlighted)",
-    "path": [
-      "Get Funded",
-      "Get Funded (2 Accounts bundle highlighted)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (2 Accounts bundle selected)",
-    "path": [
-      "Get Funded",
-      "Get Funded (2 Accounts bundle selected)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Billing Details section visible)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Billing Details section visible)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Coupon Code section visible)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Coupon Code section visible)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Your Order and Online Payment sections visible)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Your Order and Online Payment sections visible)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Card Number field highlighted)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Card Number field highlighted)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Card Number field focused)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Card Number field focused)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Card Number field partially filled)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Card Number field partially filled)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (CVV field partially filled)",
-    "path": [
-      "Get Funded",
-      "Get Funded (CVV field partially filled)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (More of payment section visible)",
-    "path": [
-      "Get Funded",
-      "Get Funded (More of payment section visible)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Card Number field highlighted, screen recording overlay appears)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Card Number field highlighted, screen recording overlay appears)"
-    ]
-  },
-  {
-    "start": "Get Funded",
-    "end": "Get Funded (Screen recording controls highlighted)",
-    "path": [
-      "Get Funded",
-      "Get Funded (Screen recording controls highlighted)"
+      "Master Dashboard",
+      "Master Dashboard Support"
     ]
   }
 ]

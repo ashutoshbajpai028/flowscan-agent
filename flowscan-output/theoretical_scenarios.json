@@ -1,0 +1,425 @@
+[
+  {
+    "service": "master-dashboard",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard",
+      "master-dashboard::view",
+      "master-dashboard::redirect-gile"
+    ]
+  },
+  {
+    "service": "master-dashboard",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard",
+      "master-dashboard::view-list",
+      "master-dashboard::redirect-gile"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::generate-report",
+      "master-dashboard-reports::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::generate-ariflow-report",
+      "master-dashboard-reports::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::share-report"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::generate-report",
+      "master-dashboard-reports::share-report"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::generate-ariflow-report",
+      "master-dashboard-reports::share-report"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::download-report"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::generate-report",
+      "master-dashboard-reports::download-report"
+    ]
+  },
+  {
+    "service": "master-dashboard-reports",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-reports",
+      "master-dashboard-reports::view",
+      "master-dashboard-reports::generate-ariflow-report",
+      "master-dashboard-reports::download-report"
+    ]
+  },
+  {
+    "service": "my-reports",
+    "scenario_length": 2,
+    "flow": [
+      "my-reports",
+      "my-reports::view",
+      "my-reports::delete"
+    ]
+  },
+  {
+    "service": "my-reports",
+    "scenario_length": 2,
+    "flow": [
+      "my-reports",
+      "my-reports::view",
+      "my-reports::download-report"
+    ]
+  },
+  {
+    "service": "my-reports",
+    "scenario_length": 2,
+    "flow": [
+      "my-reports",
+      "my-reports::view",
+      "my-reports::share-report"
+    ]
+  },
+  {
+    "service": "report-templates",
+    "scenario_length": 3,
+    "flow": [
+      "report-templates",
+      "report-templates::view",
+      "report-templates::generate-report",
+      "report-templates::share-report"
+    ]
+  },
+  {
+    "service": "report-templates",
+    "scenario_length": 3,
+    "flow": [
+      "report-templates",
+      "report-templates::view",
+      "report-templates::generate-ariflow-report",
+      "report-templates::share-report"
+    ]
+  },
+  {
+    "service": "report-templates",
+    "scenario_length": 2,
+    "flow": [
+      "report-templates",
+      "report-templates::view",
+      "report-templates::share-report"
+    ]
+  },
+  {
+    "service": "master-transactions-emi-applications",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-emi-applications",
+      "master-transactions-emi-applications::institute-approval"
+    ]
+  },
+  {
+    "service": "master-transactions-emi-products",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-emi-products",
+      "master-transactions-emi-products::view"
+    ]
+  },
+  {
+    "service": "master-transactions-pg",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-pg",
+      "master-transactions-pg::view"
+    ]
+  },
+  {
+    "service": "master-transactions-autodebit-registrations",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-autodebit-registrations",
+      "master-transactions-autodebit-registrations::view-bank-details"
+    ]
+  },
+  {
+    "service": "master-transactions-autodebit-registrations",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-autodebit-registrations",
+      "master-transactions-autodebit-registrations::view"
+    ]
+  },
+  {
+    "service": "master-transactions-autodebit-registrations",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-autodebit-registrations",
+      "master-transactions-autodebit-registrations::view-ad-schedule"
+    ]
+  },
+  {
+    "service": "master-transactions-autodebit-transactions",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-autodebit-transactions",
+      "master-transactions-autodebit-transactions::view"
+    ]
+  },
+  {
+    "service": "master-transactions-autodebit-settlements",
+    "scenario_length": 1,
+    "flow": [
+      "master-transactions-autodebit-settlements",
+      "master-transactions-autodebit-settlements::view"
+    ]
+  },
+  {
+    "service": "master-dashboard-simulator",
+    "scenario_length": 1,
+    "flow": [
+      "master-dashboard-simulator",
+      "master-dashboard-simulator::ran-simulator"
+    ]
+  },
+  {
+    "service": "master-dashboard-webhooks",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-webhooks",
+      "master-dashboard-webhooks::triggered-webhooks-emi",
+      "master-dashboard-webhooks::triggered-webhooks-ad"
+    ]
+  },
+  {
+    "service": "master-dashboard-webhooks",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-webhooks",
+      "master-dashboard-webhooks::triggered-webhooks-emi",
+      "master-dashboard-webhooks::triggered-webhooks-pg"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::edit",
+      "master-dashboard-banks::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::add-bank",
+      "master-dashboard-banks::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::add_bank_institute_mapping",
+      "master-dashboard-banks::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::edit",
+      "master-dashboard-banks::download-bank-list"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::add-bank",
+      "master-dashboard-banks::download-bank-list"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::add_bank_institute_mapping",
+      "master-dashboard-banks::download-bank-list"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::download-bank-list"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::edit",
+      "master-dashboard-banks::delete_bank_institute_mapping"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::add-bank",
+      "master-dashboard-banks::delete_bank_institute_mapping"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::add_bank_institute_mapping",
+      "master-dashboard-banks::delete_bank_institute_mapping"
+    ]
+  },
+  {
+    "service": "master-dashboard-banks",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-banks",
+      "master-dashboard-banks::view",
+      "master-dashboard-banks::delete_bank_institute_mapping"
+    ]
+  },
+  {
+    "service": "master-dashboard-fee-details",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-fee-details",
+      "master-dashboard-fee-details::view",
+      "master-dashboard-fee-details::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-fee-details",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-fee-details",
+      "master-dashboard-fee-details::view-qr",
+      "master-dashboard-fee-details::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-fee-headers",
+    "scenario_length": 2,
+    "flow": [
+      "master-dashboard-fee-headers",
+      "master-dashboard-fee-headers::view",
+      "master-dashboard-fee-headers::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-fee-headers",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-fee-headers",
+      "master-dashboard-fee-headers::view",
+      "master-dashboard-fee-headers::create",
+      "master-dashboard-fee-headers::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-fee-headers",
+    "scenario_length": 3,
+    "flow": [
+      "master-dashboard-fee-headers",
+      "master-dashboard-fee-headers::view",
+      "master-dashboard-fee-headers::edit",
+      "master-dashboard-fee-headers::delete"
+    ]
+  },
+  {
+    "service": "master-dashboard-support",
+    "scenario_length": 1,
+    "flow": [
+      "master-dashboard-support",
+      "master-dashboard-support::raise-request"
+    ]
+  }
+]

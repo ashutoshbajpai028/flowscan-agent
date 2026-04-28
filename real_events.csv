@@ -1,0 +1,47 @@
+UI Label,Event Name,Service Slug,Success Comment,Failure Comment
+View,view,master-dashboard,master-dashboard view successful,master-dashboard view failed
+View List,view-list,master-dashboard,master-dashboard list view successful,master-dashboard list view failed
+Redirect to GILE Dashboard,redirect-gile,master-dashboard,User was redirected Successfully,User was not redirected
+View,view,master-dashboard-reports,master-dashboard-reports view successful,master-dashboard-reports view failed
+Summary -  Download report,download-report,master-dashboard-reports,master-dashboard-reports report download successful,master-dashboard-reports report download failed
+Share Report,share-report,master-dashboard-reports,Report shared successfully,Report share failed
+delete,delete,master-dashboard-reports,master-dashboard-reports deleted successfully,master-dashboard-reports Deletion Unsuccessful
+Generate new report,generate-report,master-dashboard-reports,Report generated successfully,Report generation failed
+Generate Airflow Report,generate-ariflow-report,master-dashboard-reports,Airflow report generated successfully,Airflow report generation failed
+View,view,my-reports,my-reports view successful,my-reports view failed
+Summary -  Download report,download-report,my-reports,my-reports report download successful,my-reports report download failed
+Share Report,share-report,my-reports,Report shared successfully,Report share failed
+delete,delete,my-reports,my-reports deleted successfully,my-reports Deletion Unsuccessful
+View,view,report-templates,report-templates view successful,report-templates view failed
+Generate new report,generate-report,report-templates,Report generated successfully,Report generation failed
+Generate Airflow Report,generate-ariflow-report,report-templates,Airflow report generated successfully,Airflow report generation failed
+Share Report,share-report,report-templates,Report shared successfully,Report share failed
+Institute Approval,institute-approval,master-transactions-emi-applications,Approval status Updated successfully,Approval status Update failed
+View,view,master-transactions-emi-products,Master Dashboard EMI Products view successful,Master Dashboard EMI Products view failed
+View,view,master-transactions-pg,Master Dashboard PG Transactions view successful,Master Dashboard PG Transactions view failed
+View,view,master-transactions-autodebit-registrations,Master Dashboard AD Registerations view successful,Master Dashboard AD Registerations view failed
+View Bank details,view-bank-details,master-transactions-autodebit-registrations,Bank details shown successfully,Bank details failure
+View Auto-debit Schedule,view-ad-schedule,master-transactions-autodebit-registrations,Auto-Debit schedule view successfully,Auto-debit schedule failed
+View,view,master-transactions-autodebit-transactions,Master Dashboard AD Transactions view successful,Master Dashboard AD Transactions view failed
+View,view,master-transactions-autodebit-settlements,Master Dashboard AD Settlements view successful,Master Dashboard AD Settlements view failed
+Ran Simulator,ran-simulator,master-dashboard-simulator,Master Dashboard Simulator ran successfully,Master Dashboard Simulator failed
+EMI Webhooks Trigger,triggered-webhooks-emi,master-dashboard-webhooks,Master Dashboard Webhooks for EMI ran successfully,Master Dashboard Webhooks for EMI failed
+PG Webhooks Trigger,triggered-webhooks-pg,master-dashboard-webhooks,Master Dashboard Webhooks for PG ran successfully,Master Dashboard Webhooks for PG failed
+AD Webhooks Trigger,triggered-webhooks-ad,master-dashboard-webhooks,Master Dashboard Webhooks for AD ran successfully,Master Dashboard Webhooks for AD failed
+View,view,master-dashboard-banks,Master Dashboard Banks view successful,Master Dashboard Banks view failed
+delete,delete,master-dashboard-banks,Master Dashboard Banks deleted successfully,Master Dashboard Banks Deletion Unsuccessful
+Edit,edit,master-dashboard-banks,Master Dashboard Banks edited successfully,Master Dashboard Banks edit failed
+Add Bank,add-bank,master-dashboard-banks,Master Dashboard Banks added successfully,Master Dashboard Banks failed
+Add bank institute mapping,add_bank_institute_mapping,master-dashboard-banks,Bank and Institute mapped successfully,Bank and Institute mapping failed
+Delete bank institute mapping,delete_bank_institute_mapping,master-dashboard-banks,Bank and Institute mapping deleted successfully,Bank and Institute mapping delete failed
+Download Bank list,download-bank-list,master-dashboard-banks,Master Dashboard Banks downloaded successfully,Master Dashboard Banks download failed
+View,view,master-dashboard-fee-details,Master Dashboard Fee Details view successful,Master Dashboard Fee Details view failed
+delete,delete,master-dashboard-fee-details,Master Dashboard Fee Details deleted successfully,Master Dashboard Fee Details Deletion Unsuccessful
+View QR,view-qr,master-dashboard-fee-details,QR viewed successfully,QR view failed
+View,view,master-dashboard-fee-headers,Master Dashboard Fee Headers view successful,Master Dashboard Fee Headers view failed
+delete,delete,master-dashboard-fee-headers,Master Dashboard Fee Headers deleted successfully,Master Dashboard Fee Headers Deletion Unsuccessful
+Create,create,master-dashboard-fee-headers,Master Dashboard Fee Headers Created Successfully,Master Dashboard Fee Headers Creation Unsuccessful
+Edit,edit,master-dashboard-fee-headers,Master Dashboard Fee Headers edited successfully,Master Dashboard Fee Headers edit failed
+Raise request,raise-request,master-dashboard-support,Master Dashboard Support request raised successfully,Master Dashboard Support request failed
+Ran Simulator,ran-simulator,master-dashboard-simulator,Master Dashboard Simulator ran successfully,Master Dashboard Simulator failed
+Raise request,raise-request,master-dashboard-support,Master Dashboard Support request raised successfully,Master Dashboard Support request failed

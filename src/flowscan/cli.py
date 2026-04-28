@@ -10,13 +10,12 @@ def main():
     
     parser.add_argument(
         "action", 
-        choices=["analyze"], 
+        choices=["analyze", "generate-theoretical"], 
         help="Action to perform"
     )
     parser.add_argument(
         "--video", 
-        required=True, 
-        help="Path to the product video file (.mp4, .mov)"
+        help="Path to the product video file (.mp4, .mov) (Required for analyze)"
     )
     parser.add_argument(
         "--events", 
@@ -31,7 +30,7 @@ def main():
     args = parser.parse_args()
 
     if args.action == "analyze":
-        if not os.path.exists(args.video):
+        if not args.video or not os.path.exists(args.video):
             print(f"Error: Video file '{args.video}' not found.")
             sys.exit(1)
             
@@ -91,6 +90,32 @@ def main():
             f.write(mermaid_md)
             
         print(f"✅ FlowScan Complete. All artifacts saved to {args.output_dir}")
+
+    elif args.action == "generate-theoretical":
+        if not args.events or not os.path.exists(args.events):
+            print(f"Error: Events CSV file '{args.events}' not found.")
+            sys.exit(1)
+            
+        print(f"Starting Theoretical Flow Generation from: {args.events}")
+        os.makedirs(args.output_dir, exist_ok=True)
+        
+        from .mapping.sheet_parser import parse_events_sheet
+        from .combinations.theoretical_engine import build_theoretical_graph, generate_theoretical_scenarios
+        from .outputs.mermaid import generate_mermaid_diagram
+        
+        events_map = parse_events_sheet(args.events)
+        graph, services = build_theoretical_graph(events_map)
+        scenarios = generate_theoretical_scenarios(graph, services)
+        
+        import json
+        with open(os.path.join(args.output_dir, "theoretical_scenarios.json"), "w") as f:
+            json.dump(scenarios, f, indent=2)
+            
+        mermaid_md = generate_mermaid_diagram(graph)
+        with open(os.path.join(args.output_dir, "theoretical_diagram.md"), "w") as f:
+            f.write(mermaid_md)
+            
+        print(f"✅ Theoretical scenarios generated. Saved to {args.output_dir}")
 
 if __name__ == "__main__":
     main()

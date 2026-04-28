@@ -33,9 +33,16 @@ export GEMINI_API_KEY="your_api_key_here"
 
 You can run `flowscan` from anywhere on your terminal.
 
-**Basic Analysis (requires a video and events CSV sheet):**
+### 1. Vision-Based Analysis (From Video)
+**Requires a video and events CSV sheet:**
 ```bash
 flowscan analyze --video /path/to/recording.mov --events /path/to/events.csv
+```
+
+### 2. Theoretical Scenario Generation (No Video Required)
+You can automatically generate exhaustive user flows and cross-combinations for every single service defined in your Events CSV. This mathematically maps out every potential path based purely on your tracking sheet rules!
+```bash
+flowscan generate-theoretical --events /path/to/events.csv
 ```
 
 **Customizing Output Directory:**

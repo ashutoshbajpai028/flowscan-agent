@@ -1,194 +1,90 @@
 [
   {
-    "screen": "Choose Your Account",
-    "action": "Hover",
-    "element": "3 step button",
-    "result_screen": "Choose Your Account (3 step button highlighted)",
-    "timestamp": "0.00",
+    "screen": "Master Dashboard",
+    "action": "click",
+    "element": "Master Dashboard Banks",
+    "result_screen": "Master Dashboard Banks",
+    "timestamp": "1.00",
     "event_mapping": null
   },
   {
-    "screen": "Choose Your Account",
-    "action": "Click",
-    "element": "3 step button",
-    "result_screen": "Choose Your Account (3 step selected, right panel details updated)",
-    "timestamp": "1.99",
+    "screen": "Master Dashboard Banks",
+    "action": "click",
+    "element": "Edit Bank details",
+    "result_screen": "Edit Bank modal",
+    "timestamp": "5.00",
+    "event_mapping": {
+      "UI Label": "Edit",
+      "Event Name": "edit",
+      "Service Slug": "master-dashboard-banks",
+      "Success Comment": "Master Dashboard Banks edited successfully",
+      "Failure Comment": "Master Dashboard Banks edit failed"
+    }
+  },
+  {
+    "screen": "Master Dashboard",
+    "action": "click",
+    "element": "Master Dashboard Reports",
+    "result_screen": "Master Dashboard Reports",
+    "timestamp": "10.00",
     "event_mapping": null
   },
   {
-    "screen": "Choose Your Account",
-    "action": "Hover",
-    "element": "TRADELOCKER platform button",
-    "result_screen": "Choose Your Account (TRADELOCKER button highlighted)",
-    "timestamp": "3.49",
+    "screen": "Master Dashboard Reports",
+    "action": "click",
+    "element": "Generate new report",
+    "result_screen": "Report Generation started",
+    "timestamp": "12.00",
+    "event_mapping": {
+      "UI Label": "Generate new report",
+      "Event Name": "generate-report",
+      "Service Slug": "master-dashboard-reports",
+      "Success Comment": "Report generated successfully",
+      "Failure Comment": "Report generation failed"
+    }
+  },
+  {
+    "screen": "Master Dashboard Reports",
+    "action": "click",
+    "element": "Download report",
+    "result_screen": "Report downloaded",
+    "timestamp": "15.00",
+    "event_mapping": {
+      "UI Label": "Summary -  Download report",
+      "Event Name": "download-report",
+      "Service Slug": "master-dashboard-reports",
+      "Success Comment": "master-dashboard-reports report download successful",
+      "Failure Comment": "master-dashboard-reports report download failed"
+    }
+  },
+  {
+    "screen": "Master Dashboard",
+    "action": "click",
+    "element": "Master Dashboard Webhooks",
+    "result_screen": "Master Dashboard Webhooks",
+    "timestamp": "20.00",
     "event_mapping": null
   },
   {
-    "screen": "Choose Your Account",
-    "action": "Click",
-    "element": "TRADELOCKER platform button",
-    "result_screen": "Choose Your Account (TRADELOCKER selected, Account size options appear)",
-    "timestamp": "3.99",
+    "screen": "Master Dashboard",
+    "action": "click",
+    "element": "Master Dashboard Support",
+    "result_screen": "Master Dashboard Support",
+    "timestamp": "30.00",
     "event_mapping": null
   },
   {
-    "screen": "Choose Your Account",
-    "action": "Scroll",
-    "element": "Page scrollbar",
-    "result_screen": "Choose Your Account (Account size options visible)",
-    "timestamp": "4.98",
-    "event_mapping": null
-  },
-  {
-    "screen": "Choose Your Account",
-    "action": "Hover",
-    "element": "25K account size button",
-    "result_screen": "Choose Your Account (25K button highlighted)",
-    "timestamp": "9.97",
-    "event_mapping": null
-  },
-  {
-    "screen": "Choose Your Account",
-    "action": "Click",
-    "element": "25K account size button",
-    "result_screen": "Choose Your Account (25K selected, 'Get Funded' button price updated)",
-    "timestamp": "10.47",
-    "event_mapping": null
-  },
-  {
-    "screen": "Choose Your Account",
-    "action": "Click",
-    "element": "Get Funded button",
-    "result_screen": "Get Funded (Product Details screen)",
-    "timestamp": "10.96",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Navigate",
-    "element": "N/A",
-    "result_screen": "Get Funded (Product Details screen loaded)",
-    "timestamp": "11.46",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Scroll",
-    "element": "Page scrollbar",
-    "result_screen": "Get Funded (Add-ons and Bundles sections visible)",
-    "timestamp": "11.96",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Hover",
-    "element": "2 Accounts bundle option",
-    "result_screen": "Get Funded (2 Accounts bundle highlighted)",
-    "timestamp": "12.46",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Click",
-    "element": "2 Accounts bundle option",
-    "result_screen": "Get Funded (2 Accounts bundle selected)",
-    "timestamp": "13.46",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Scroll",
-    "element": "Page scrollbar",
-    "result_screen": "Get Funded (Billing Details section visible)",
-    "timestamp": "13.96",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Scroll",
-    "element": "Page scrollbar",
-    "result_screen": "Get Funded (Coupon Code section visible)",
-    "timestamp": "14.45",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Scroll",
-    "element": "Page scrollbar",
-    "result_screen": "Get Funded (Your Order and Online Payment sections visible)",
-    "timestamp": "15.45",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Hover",
-    "element": "Card Number input field",
-    "result_screen": "Get Funded (Card Number field highlighted)",
-    "timestamp": "16.45",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Click",
-    "element": "Card Number input field",
-    "result_screen": "Get Funded (Card Number field focused)",
-    "timestamp": "18.94",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Type",
-    "element": "Card Number input field",
-    "result_screen": "Get Funded (Card Number field partially filled)",
-    "timestamp": "19.44",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Type",
-    "element": "CVV input field",
-    "result_screen": "Get Funded (CVV field partially filled)",
-    "timestamp": "19.94",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Scroll",
-    "element": "Page scrollbar",
-    "result_screen": "Get Funded (More of payment section visible)",
-    "timestamp": "20.93",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Scroll",
-    "element": "Page scrollbar",
-    "result_screen": "Get Funded (Your Order and Online Payment sections visible)",
-    "timestamp": "22.93",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Hover",
-    "element": "Card Number input field",
-    "result_screen": "Get Funded (Card Number field highlighted, screen recording overlay appears)",
-    "timestamp": "23.42",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Hover",
-    "element": "Screen recording controls",
-    "result_screen": "Get Funded (Screen recording controls highlighted)",
-    "timestamp": "23.92",
-    "event_mapping": null
-  },
-  {
-    "screen": "Get Funded",
-    "action": "Hover",
-    "element": "Screen recording controls",
-    "result_screen": "Get Funded (Screen recording controls highlighted)",
-    "timestamp": "24.42",
-    "event_mapping": null
+    "screen": "Master Dashboard Support",
+    "action": "click",
+    "element": "Raise request",
+    "result_screen": "Support Request modal",
+    "timestamp": "32.00",
+    "event_mapping": {
+      "UI Label": "Raise request",
+      "Event Name": "raise-request",
+      "Service Slug": "master-dashboard-support",
+      "Success Comment": "Master Dashboard Support request raised successfully",
+      "Failure Comment": "Master Dashboard Support request failed"
+    }
   }
 ]

@@ -31,33 +31,35 @@ Return a JSON array of objects with the following schema:
 Only return valid JSON. Do not include markdown code blocks like ```json.
 """
     
-    contents = [prompt]
+    all_interactions = []
+    chunk_size = 30
     
-    # To avoid payload size limits, we should ideally batch or sample further if > 30 frames.
-    # The frame sampler should have reduced this to a manageable number (e.g. 25 frames).
-    for idx, path in enumerate(frame_paths):
+    for i in range(0, len(frame_paths), chunk_size):
+        chunk_paths = frame_paths[i:i + chunk_size]
+        contents = [prompt]
+        
+        for idx, path in enumerate(chunk_paths):
+            try:
+                img = Image.open(path)
+                contents.append(img)
+                contents.append(f"Frame {i + idx}: {os.path.basename(path)}")
+            except Exception as e:
+                print(f"Error loading {path}: {e}")
+                
+        print(f"Sending frames {i} to {i + len(chunk_paths) - 1} to Gemini Vision...")
+        
         try:
-            img = Image.open(path)
-            contents.append(img)
-            contents.append(f"Frame {idx}: {os.path.basename(path)}")
+            response = client.models.generate_content(
+                model='gemini-2.5-flash',
+                contents=contents,
+                config=types.GenerateContentConfig(
+                    temperature=0.1,
+                    response_mime_type="application/json"
+                )
+            )
+            interactions = json.loads(response.text)
+            all_interactions.extend(interactions)
         except Exception as e:
-            print(f"Error loading {path}: {e}")
+            print(f"Error processing chunk {i}: {e}")
             
-    print(f"Sending {len(frame_paths)} frames to Gemini Vision...")
-    
-    response = client.models.generate_content(
-        model='gemini-2.5-flash',
-        contents=contents,
-        config=types.GenerateContentConfig(
-            temperature=0.1,
-            response_mime_type="application/json"
-        )
-    )
-    
-    try:
-        interactions = json.loads(response.text)
-        return interactions
-    except json.JSONDecodeError:
-        print("Failed to parse JSON from Gemini. Raw output:")
-        print(response.text)
-        return []
+    return all_interactions

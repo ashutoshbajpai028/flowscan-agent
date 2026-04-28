@@ -1,0 +1,167 @@
+Service Name	Service Name	Service Slug
+Master Dashboard Transactions > EMI	Master Dashboard EMI 	master-transactions-emi-applications
+	Master Dashboard EMI Products	master-transactions-emi-products
+Master Dashboard Transactions > PG	Master Dashboard PG Transactions	master-transactions-pg
+Master Dashboard Transactions > Auto Debit	Master Dashboard AD Registerations	master-transactions-autodebit-registrations
+	Master Dashboard AD Transactions	master-transactions-autodebit-transactions
+	Master Dashboard AD Settlements	master-transactions-autodebit-settlements
+Master Dashboard Simulator	Master Dashboard Simulator	master-dashboard-simulator
+Master Dashboard Webhooks	Master Dashboard Webhooks	master-dashboard-webhooks
+Master Dashboard Banks	Master Dashboard Banks	master-dashboard-banks
+Master Dashboard Fee Details	Master Dashboard Fee Details	master-dashboard-fee-details
+Master Dashboard Fee Headers	Master Dashboard Fee Headers	master-dashboard-fee-headers
+Master Dashboard Support	Master Dashboard Support	master-dashboard-support
+Transactions > EMI	EMI Disbursements 	transactions-emi-disbursements
+Master Dashboard > EMI	EMI Disbursements 	master-transactions-emi-disbursements
+---
+View	view	_service_name_ view successful	_service_name_ view failed
+View List	view-list	_service_name_ list view successful	_service_name_ list view failed
+Redirect to GILE Dashboard	redirect-gile	User was redirected Successfully	User was not redirected
+Create class	create-class	Class Created Successfully	Class creation failed
+Edit Class	edit-class	Class Edited Successfully	Class edit failed
+delete	delete	_service_name_ deleted successfully	__SERVICE_NAME__ Deletion Unsuccessful
+ colle	activate-class	Class activated Successfully	Class activation failed
+Class Inactivation	deactivate-class	Class deactivated Successfully	Class deactivation failed
+Create Fee header	create-fee-header	Fee header created successfully	Fee header creation failed
+Mark Fee header as active	activate-fee-header	Fee header activated Successfully	Fee header activation failed
+Mark Fee header as inactive	deactivate-fee-header	Fee header deactivated Successfully	Fee header deactivation failed
+Add Student	create-student	Student created successfully 	Student creation failed
+Student Bulk upload	bulk-create-student	Bulk students created successfully	Bulk students creation failed
+Summary - Add offline collection	add-offline-collection	Offline collection added successfully	Offline collection addition failed
+Summary -  Download report	download-report	_service_name_ report download successful	_service_name_ report download failed
+EMI Application rejected	reject-application	Application rejection successful	Application rejection failed
+EMI Application approved	approve-application	Application approved	Application approval failure
+View Bank details	view-bank-details	Bank details shown successfully	Bank details failure
+Edit	edit	_service_name_ edited successfully	_service_name_ edit failed
+Copy	copy	_service_name_ copied successfully	_service_name_ copy failed
+Share	share	_service_name_ shared successfully	_service_name_ share failed
+Create QR code	create-qr	QR code generated successfully	QR code generation failed
+Create a Payment link	create-payment-link	Payment Link generated successfully	Payment link generation failed
+Share Report	share-report	Report shared successfully	Report share failed
+Generate new report	generate-report	Report generated successfully	Report generation failed
+View Auto-debit Schedule	view-ad-schedule	Auto-Debit schedule view successfully	Auto-debit schedule failed
+View Breakup	view-breakup	User redirection to Registration break-up successfully	User redirection to Registration break-up failed
+Student Activated	student-activated	Student activated successfully	Student activation failed
+Student Deactivated	student-deactivated	Student dectivated successfully	Student deactivation failed
+Assigned	assign	__SERVICE_NAME__ assigned successfully	__SERVICE_NAME__ assignment failed
+Unassigned	unassign	__SERVICE_NAME__ unassigned successfully	__SERVICE_NAME__ unassigning failed
+Create	create	__SERVICE_NAME__ Created Successfully	__SERVICE_NAME__ Creation Unsuccessful
+Fetch Unpaid Students	fetch-unpaid-students	Unpaid students fetch was successful	Unpaid students fetch was unsuccessful
+Sample sheet Generation	sample-file-creation	Sample File generated successfully	Sample File generation failed
+Sample file download	download-sample-file	Sample File downloaded successfully	Sample File download unsuccessful
+Sheet uploaded	upload-sample-file	Sample File uploaded successfully	Sample File upload failed
+Sheet Deleted	delete-file	Sample sheet deleted	Sample sheet deletion failed
+Sheet verified	uploaded-file-verified	Uploaded File verified successfully	Uploaded File verification failed
+Create bulk payment links	create-bulk-payment-link	Bulk Payment links generated successfully	Bulk Payment links generation failure
+Response file generation	response-file	Response file generated successfully	Response file generation failed
+Download Response file	download-response-file	Response file downloaded successfully	Response file download failed
+Create scheduled payment link	create-schedule	Scheduled payment link created successfully	Scheduled payment link creation failed
+Active payment link	active	Payment link activated successfully 	Payment link activation failed
+Inactive payment link	inactive	Payment link inactive successfully	Payment link inactivation failed
+Restore	restore	__SERVICE_NAME__ restore successfully	__SERVICE_NAME__ restore failed
+View Deleted	view-deleted	View deleted __SERVICE_NAME__ successfully	View deleted __SERVICE_NAME__ failed
+Bulk assign	bulk-assign	Bulk assign __SERVICE_NAME__ successfully	Bulk assign __SERVICE_NAME__ failed
+Bulk Unassigned	bulk-unassign	Bulk unassign __SERVICE_NAME__ successfully	Bulk unassign __SERVICE_NAME__ failed
+Student FT file creation	student-ft-file-creation	Student FT file created successfully	Student FT file creation failed
+Student FT file downloaded	download-student-ft-file	Student FT file downloaded successfully	Student FT file download failed
+Student FT file uploaded	upload-student-ft-file	Student FT file uploaded successfully	Student FT file upload failed
+Student FT file verified	student-ft-file-verified	Student FT file verified successfully 	Student FT file verification failed
+Student Response file	response-student-file	Student Response file generated successfully	Student Response file generation failed
+Student FT Respine file	response-student-ft-file	Student FT Response file generated successfully	Student FT Response file generation failed
+Create Payment Page	create-payment-page	Payment Page created successfully	Payment Page creation failed
+Form Creation	create-form	Form created successfully 	Form creation failed
+Generate Airflow Report	generate-ariflow-report	Airflow report generated successfully	Airflow report generation failed
+Refresh	refresh	__SERVICE_NAME__ Refreshed successfully	__SERVICE_NAME__ Refreshed failed
+Module Redirect	module-redirect	User was redirected to module successfully	User was not redirected to module successfully
+Back To Home	back-home	User was redirected to home successfully	User redirection to home failed
+Slug Switch	slug-switch	Slug switched successfully	Slug switch failed
+Create Lead	create-lead	Lead created successfully 	Lead creation failed
+Leads Upload Sheet Generation	leads-generate-sheet	Lead upload file generated successfully	Lead upload file generation failed
+Leads Upload Sheet Download	leads-sheet-download	Lead upload file downloaded successfully	Lead upload file download failed
+Leads Sheet Upload	leads-upload-sheet	Lead upload file uploaded successfully	Lead upload file failed
+Leads Sheet Deleted	leads-delete-sheet	Lead upload file deleted	Lead upload file deletion failed
+Leads Sheet Verified	leads-verify-sheet	Uploaded leads sheet verified successfully	Uploaded leads sheet verification failed
+Leads Response File Generation	leads-response-sheet	Leads response file generated successfully	Leads response file generation failed
+Lead Bulk Upload	bulk-create-lead	Bulk Lead created successfully	Bulk Lead creation failed
+Send Reminder	send-reminder	Reminder sent successfully 	Failed to send reminder 
+Approve	approve	__SERVICE_NAME__approved successfully	__SERVICE_NAME__approved failed
+Reject	reject	__SERVICE_NAME__rejected successfully	__SERVICE_NAME__rejection failed
+In-Progress	in-progress	__SERVICE_NAME__in-progress successfully	__SERVICE_NAME__in-progress failed
+Lead Status Update	lead-status-update	Lead status upated successfully	Lead status updation failed
+Schedule Visit	schedule-visit	Visit scheduled successfully	Visit scheduling failed
+Edit Visit	edit-visit	Visit edited successfully 	Visit edit failed
+Mark Visit Complete	mark-visit-complete	Visit marked complete successfully	Marking visit complete failed
+Edit Sub Stage	edit-sub-stage	__SERVICE_NAME__sub stage edited successfully	__SERVICE_NAME__sub stage edition failed
+Create Application	create-application	Application created successfully	Application creation failed
+Download Document	download-document	Documents downloaded successfully	Document download failed
+Upload Document	upload-document	Documents uploaded successfully	Document upload failed
+Verify Document	verify-document	Documents verified successfully 	Document verification failed
+Add Comment	add-comment	Comment added successfully	Comment addition failed
+Download Offer Letter	download-offerletter	Offer letter downloaded successfully	Offer letter download failed
+Review Approved	review-approved	Application review approved successfully	Application review approval failed
+Review Rejected	review-rejected	Application review rejected successfully	Application review rejection failed
+Institute Approval	institute-approval	Approval status Updated successfully	Approval status Update failed
+Ran Simulator	ran-simulator	__SERVICE_NAME__ ran successfully	__SERVICE_NAME__ failed
+EMI Webhooks Trigger	triggered-webhooks-emi	__SERVICE_NAME__ for EMI ran successfully	__SERVICE_NAME__ for EMI failed
+PG Webhooks Trigger	triggered-webhooks-pg	__SERVICE_NAME__ for PG ran successfully	__SERVICE_NAME__ for PG failed
+AD Webhooks Trigger	triggered-webhooks-ad	__SERVICE_NAME__ for AD ran successfully	__SERVICE_NAME__ for AD failed
+Add Bank	add-bank	__SERVICE_NAME__ added successfully	__SERVICE_NAME__ failed
+Add bank institute mapping	add_bank_institute_mapping	Bank and Institute mapped successfully	Bank and Institute mapping failed
+Delete bank institute mapping	delete_bank_institute_mapping	Bank and Institute mapping deleted successfully	Bank and Institute mapping delete failed
+Download Bank list	download-bank-list	__SERVICE_NAME__ downloaded successfully	__SERVICE_NAME__ download failed
+View QR	view-qr	QR viewed successfully	QR view failed
+Raise request	raise-request	__SERVICE_NAME__ request raised successfully	__SERVICE_NAME__ request failed
+View Stats	view-stats	Admissions Stats viewed successfully 	Admissions Stats view failed
+---
+login	
+master-dashboard	view
+master-dashboard	view-list
+master-dashboard	redirect-gile
+master-dashboard-reports	view
+master-dashboard-reports	download-report
+master-dashboard-reports	share-report
+master-dashboard-reports	delete
+master-dashboard-reports	generate-report
+master-dashboard-reports	generate-ariflow-report
+my-reports	view
+my-reports	download-report
+my-reports	share-report
+my-reports	delete
+report-templates	view
+report-templates	generate-report
+report-templates	generate-ariflow-report
+report-templates	share-report
+master-transactions-emi-applications	institute-approval
+master-transactions-emi-products	view
+master-transactions-pg	view
+master-transactions-autodebit-registrations	view
+master-transactions-autodebit-registrations	view-bank-details
+master-transactions-autodebit-registrations	view-ad-schedule
+master-transactions-autodebit-transactions	view
+master-transactions-autodebit-settlements	view
+master-dashboard-simulator	ran-simulator
+master-dashboard-webhooks	triggered-webhooks-emi
+master-dashboard-webhooks	triggered-webhooks-pg
+master-dashboard-webhooks	triggered-webhooks-ad
+master-dashboard-banks	view
+master-dashboard-banks	delete
+master-dashboard-banks	edit
+master-dashboard-banks	add-bank
+master-dashboard-banks	add_bank_institute_mapping
+master-dashboard-banks	delete_bank_institute_mapping
+master-dashboard-banks	download-bank-list
+master-dashboard-fee-details	view
+master-dashboard-fee-details	delete
+master-dashboard-fee-details	view-qr
+master-dashboard-fee-details	create-fee-details
+master-dashboard-fee-details	bulk-create-fee-details
+master-dashboard-fee-headers	view
+master-dashboard-fee-headers	delete
+master-dashboard-fee-headers	create
+master-dashboard-fee-headers	edit
+master-dashboard-support	raise-request
+master-dashboard-simulator	ran-simulator
+master-dashboard-webhooks	trigger-webhooks-emi
+master-dashboard-webhooks	trigger-webhooks-pg
+master-dashboard-webhooks	trigger-webhooks-ad
+master-dashboard-support	raise-request
